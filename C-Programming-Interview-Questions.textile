@@ -1,4 +1,5 @@
 **1. What do you mean by Dangling Pointer Variable in C Programming?**
 **Ans:** A Pointer in C Programming is used to point to the memory location of an existing variable. In case that particular variable is deleted and the Pointer is still pointing to the exact memory location, then that particular pointer variable is called a Dangling Pointer Variable.
 
-
+2. What do you mean by the Scope of the variable? What is the scope of the variables in C?
+Ans: The scope of the variable can be defined as the part of the code area where the variables declared in the program can be accessed directly. In C, all identifiers are lexically (or statically) scoped.
