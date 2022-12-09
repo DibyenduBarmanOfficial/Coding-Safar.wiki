@@ -18,7 +18,7 @@
 
 **Q7. Can I declare the same variable name for the variables which have different scopes?**
 **Ans:** Yes, the Same variable name can be declared to the variables with different variable scopes as in the following example.
-`int var;
+int var;
 void function() 
 { 
    int variable; 
@@ -26,7 +26,7 @@ void function()
 int main() 
 { 
    int variable; 
-}`
+}
 
 **Q8. Which variable can be used to access Union data members if the Union variable is declared as a pointer variable?**
 **Ans:** Arrow Operator( -> ) can be used to access the data members of a Union if the Union Variable is declared as a pointer variable.
