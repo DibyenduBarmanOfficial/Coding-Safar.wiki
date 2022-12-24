@@ -1,0 +1,2 @@
+**Q1. What is the limitation of the pointer arithmetic?**
+**Ans.** We can do only pointer **addition and subtraction** but we can't do pointer **multiplication, division, or bitwise** operation. 
